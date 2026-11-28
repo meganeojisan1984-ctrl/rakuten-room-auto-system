@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-02T22:55:01.527Z",
-    "agent": "analyst",
-    "ok": true,
-    "summary": "履歴220件(計測済137) 実売0件(¥0) mode=likes"
-  },
-  {
-    "ts": "2026-11-02T22:55:05.200Z",
-    "agent": "commander",
-    "ok": true,
-    "summary": "第116世代へ更新 (ルールベース)、警告0件"
-  },
-  {
-    "ts": "2026-11-16T03:49:56.558Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (美容家電)"
-  },
-  {
     "ts": "2026-11-16T03:49:58.938Z",
     "agent": "copywriter",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "poster",
     "ok": false,
     "summary": "成功0件/失敗1件 (投稿がROOMに反映されませんでした（商品一覧で未掲載を確認。この商品は再投稿しません）)"
+  },
+  {
+    "ts": "2026-11-28T21:54:29.945Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "20件抽出、履歴11件のいいね数を更新"
+  },
+  {
+    "ts": "2026-11-28T21:54:29.953Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴250件(計測済158) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-11-28T21:54:33.118Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第129世代へ更新 (ルールベース)、警告1件"
   }
 ]
