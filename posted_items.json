@@ -1,6 +1,5 @@
 {
   "postedItemCodes": [
-    "kyarahouse:10097851",
     "air-rhizome:10011885",
     "fufugaga:10000252",
     "akol:10000693",
@@ -499,7 +498,8 @@
     "ishidasp:10008473",
     "kiseki-shop:10008063",
     "baselab:10000410",
-    "chamonix:10002273"
+    "chamonix:10002273",
+    "onlystyle:10001108"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -514,5 +514,5 @@
     "tirtir:10000155",
     "leapgrow:10000314"
   ],
-  "postTypeIndex": 0
+  "postTypeIndex": 1
 }

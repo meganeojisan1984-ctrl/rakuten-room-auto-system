@@ -3402,5 +3402,18 @@
     "captionHead": "これ知らないと冬山装備で無駄に出費してるかも…特に",
     "slot": "slot2",
     "itemCodeHash": "e13203365143"
+  },
+  {
+    "ts": "2026-11-29T13:13:06.548Z",
+    "itemCode": "onlystyle:10001108",
+    "itemName": "【メーカー直販】オンリースタイル 車中泊専用マット 標準サイズ 1枚　安心のメーカー直販",
+    "genreName": "アウトドア",
+    "price": 17600,
+    "postType": 2,
+    "hour": 22,
+    "hook": "story",
+    "captionHead": "深夜2時、後部座席で体勢を直しては寝落ち…って週末",
+    "slot": "slot2",
+    "itemCodeHash": "15cdba982d41"
   }
 ]
