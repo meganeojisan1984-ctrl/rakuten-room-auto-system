@@ -3428,5 +3428,18 @@
     "captionHead": "先月までの私: シャンプーでごまかしてた頭皮ケア ",
     "slot": "slot1",
     "itemCodeHash": "d93d559128b0"
+  },
+  {
+    "ts": "2026-11-30T15:10:21.651Z",
+    "itemCode": "bouhan-bousai-goods:10010327",
+    "itemName": "遠赤外線暖房 アーバンホット [RH-2201] ゼンケン 暖房 ヒーター あったか 冷え性 足先 生活家電 薄型 タイマー 電気 ヒーター（旧 RH-2200）",
+    "genreName": "家電製品",
+    "price": 39050,
+    "postType": 2,
+    "hour": 0,
+    "hook": "surprise",
+    "captionHead": "え、待って。朝起きて足元が冷たくて動けない日々、も",
+    "slot": "slot2",
+    "itemCodeHash": "5989b61fcf4d"
   }
 ]

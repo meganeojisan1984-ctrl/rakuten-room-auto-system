@@ -1,29 +1,5 @@
 [
   {
-    "ts": "2026-11-16T12:35:29.906Z",
-    "agent": "poster",
-    "ok": true,
-    "summary": "skipped (SKIP_ROOM=1)"
-  },
-  {
-    "ts": "2026-11-16T12:36:44.092Z",
-    "agent": "promoter",
-    "ok": true,
-    "summary": "IG=成功, Threads=失敗/未設定"
-  },
-  {
-    "ts": "2026-11-16T21:19:34.906Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (ダイエット商品)"
-  },
-  {
-    "ts": "2026-11-16T21:19:54.423Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ2)"
-  },
-  {
     "ts": "2026-11-16T21:24:33.239Z",
     "agent": "poster",
     "ok": false,
@@ -1195,6 +1171,30 @@
   },
   {
     "ts": "2026-11-30T03:56:25.385Z",
+    "agent": "promoter",
+    "ok": true,
+    "summary": "IG=成功, Threads=失敗/未設定"
+  },
+  {
+    "ts": "2026-11-30T15:06:35.567Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (家電製品)"
+  },
+  {
+    "ts": "2026-11-30T15:06:52.802Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ2)"
+  },
+  {
+    "ts": "2026-11-30T15:06:52.803Z",
+    "agent": "poster",
+    "ok": true,
+    "summary": "skipped (SKIP_ROOM=1)"
+  },
+  {
+    "ts": "2026-11-30T15:10:21.650Z",
     "agent": "promoter",
     "ok": true,
     "summary": "IG=成功, Threads=失敗/未設定"

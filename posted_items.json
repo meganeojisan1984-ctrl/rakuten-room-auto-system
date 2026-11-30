@@ -1,7 +1,5 @@
 {
   "postedItemCodes": [
-    "air-rhizome:10011885",
-    "fufugaga:10000252",
     "akol:10000693",
     "emuemushop:10021345",
     "swarotonya:10002610",
@@ -500,7 +498,8 @@
     "baselab:10000410",
     "chamonix:10002273",
     "onlystyle:10001108",
-    "marble-inc:10000662"
+    "marble-inc:10000662",
+    "bouhan-bousai-goods:10010327"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -516,5 +515,5 @@
     "leapgrow:10000314",
     "nippon-shinyaku-shop:10000228"
   ],
-  "postTypeIndex": 0
+  "postTypeIndex": 1
 }
