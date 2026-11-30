@@ -499,7 +499,8 @@
     "kiseki-shop:10008063",
     "baselab:10000410",
     "chamonix:10002273",
-    "onlystyle:10001108"
+    "onlystyle:10001108",
+    "marble-inc:10000662"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -515,5 +516,5 @@
     "leapgrow:10000314",
     "nippon-shinyaku-shop:10000228"
   ],
-  "postTypeIndex": 2
+  "postTypeIndex": 0
 }
