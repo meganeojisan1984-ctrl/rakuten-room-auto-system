@@ -1,29 +1,5 @@
 [
   {
-    "ts": "2026-11-16T12:30:47.844Z",
-    "agent": "poster",
-    "ok": true,
-    "summary": "成功1件/失敗0件"
-  },
-  {
-    "ts": "2026-11-16T12:34:14.000Z",
-    "agent": "promoter",
-    "ok": true,
-    "summary": "IG=成功, Threads=失敗/未設定"
-  },
-  {
-    "ts": "2026-11-16T12:35:15.228Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (アウトドア)"
-  },
-  {
-    "ts": "2026-11-16T12:35:29.906Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ1)"
-  },
-  {
     "ts": "2026-11-16T12:35:29.906Z",
     "agent": "poster",
     "ok": true,
@@ -1198,5 +1174,29 @@
     "agent": "commander",
     "ok": true,
     "summary": "第130世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-11-30T03:50:25.872Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (美容機器)"
+  },
+  {
+    "ts": "2026-11-30T03:50:40.537Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ1)"
+  },
+  {
+    "ts": "2026-11-30T03:53:05.545Z",
+    "agent": "poster",
+    "ok": true,
+    "summary": "成功1件/失敗0件"
+  },
+  {
+    "ts": "2026-11-30T03:56:25.385Z",
+    "agent": "promoter",
+    "ok": true,
+    "summary": "IG=成功, Threads=失敗/未設定"
   }
 ]

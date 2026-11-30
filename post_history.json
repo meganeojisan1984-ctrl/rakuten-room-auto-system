@@ -3415,5 +3415,18 @@
     "captionHead": "深夜2時、後部座席で体勢を直しては寝落ち…って週末",
     "slot": "slot2",
     "itemCodeHash": "15cdba982d41"
+  },
+  {
+    "ts": "2026-11-30T03:56:25.386Z",
+    "itemCode": "marble-inc:10000662",
+    "itemName": "【限定色あり】【1年保証】【レビューで「ヘアオイル」プレゼント！】ゾーガンキンスカルプ EMS ヘッドスパ 180g（ゴールド／ヴァイオレッド／スカルププロ CL-ZKS2）ZOGANKIN スカルプブラシ 頭皮ブラシ シリコン スカルプケア CouleurLabo クルールラボ",
+    "genreName": "美容機器",
+    "price": 9780,
+    "postType": 1,
+    "hour": 12,
+    "hook": "beforeafter",
+    "captionHead": "先月までの私: シャンプーでごまかしてた頭皮ケア ",
+    "slot": "slot1",
+    "itemCodeHash": "d93d559128b0"
   }
 ]
