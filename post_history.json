@@ -3013,8 +3013,8 @@
     "captionHead": "深夜2時、テレビ見ながら「これで明日こそ続けられる",
     "slot": "slot0",
     "itemCodeHash": "06d3f6b9d369",
-    "likes": 2,
-    "likesUpdatedAt": "2026-11-17T22:43:58.162Z"
+    "likes": 3,
+    "likesUpdatedAt": "2026-12-01T05:04:27.195Z"
   },
   {
     "ts": "2026-11-17T00:44:58.191Z",
@@ -3170,8 +3170,8 @@
     "captionHead": "これ知らないとキャンプで地味に損してるかも…！って",
     "slot": "slot2",
     "itemCodeHash": "3e6a7623748e",
-    "likes": 7,
-    "likesUpdatedAt": "2026-11-25T23:19:41.797Z"
+    "likes": 8,
+    "likesUpdatedAt": "2026-12-01T05:04:27.195Z"
   },
   {
     "ts": "2026-11-21T18:27:02.932Z",
@@ -3200,8 +3200,8 @@
     "captionHead": "深夜2時、また台所で「夜食どうしよう…」と冷蔵庫と",
     "slot": "slot0",
     "itemCodeHash": "56f5b074ba37",
-    "likes": 7,
-    "likesUpdatedAt": "2026-11-24T23:39:39.760Z"
+    "likes": 8,
+    "likesUpdatedAt": "2026-12-01T05:04:27.195Z"
   },
   {
     "ts": "2026-11-22T12:26:06.984Z",
@@ -3427,7 +3427,9 @@
     "hook": "beforeafter",
     "captionHead": "先月までの私: シャンプーでごまかしてた頭皮ケア ",
     "slot": "slot1",
-    "itemCodeHash": "d93d559128b0"
+    "itemCodeHash": "d93d559128b0",
+    "likes": 7,
+    "likesUpdatedAt": "2026-12-01T05:04:27.195Z"
   },
   {
     "ts": "2026-11-30T15:10:21.651Z",
