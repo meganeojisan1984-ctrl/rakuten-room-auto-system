@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-16T21:24:33.239Z",
-    "agent": "poster",
-    "ok": false,
-    "summary": "成功0件/失敗1件 (投稿完了確認タイムアウト（投稿結果不明。再送禁止）)"
-  },
-  {
-    "ts": "2026-11-16T23:31:58.106Z",
-    "agent": "metrics",
-    "ok": true,
-    "summary": "37件抽出、履歴6件のいいね数を更新"
-  },
-  {
-    "ts": "2026-11-16T23:31:58.114Z",
-    "agent": "analyst",
-    "ok": true,
-    "summary": "履歴222件(計測済138) 実売0件(¥0) mode=likes"
-  },
-  {
     "ts": "2026-11-16T23:32:01.450Z",
     "agent": "commander",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "promoter",
     "ok": true,
     "summary": "IG=成功, Threads=失敗/未設定"
+  },
+  {
+    "ts": "2026-12-01T00:28:50.410Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (美容家電)"
+  },
+  {
+    "ts": "2026-12-01T00:29:05.344Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ3)"
+  },
+  {
+    "ts": "2026-12-01T00:33:51.656Z",
+    "agent": "poster",
+    "ok": false,
+    "summary": "成功0件/失敗1件 (投稿がROOMに反映されませんでした（商品一覧で未掲載を確認。この商品は再投稿しません）)"
   }
 ]
