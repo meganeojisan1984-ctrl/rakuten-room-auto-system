@@ -499,7 +499,8 @@
     "chamonix:10002273",
     "onlystyle:10001108",
     "marble-inc:10000662",
-    "bouhan-bousai-goods:10010327"
+    "bouhan-bousai-goods:10010327",
+    "jyousui:10004280"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -516,5 +517,5 @@
     "nippon-shinyaku-shop:10000228",
     "enterb:10000148"
   ],
-  "postTypeIndex": 2
+  "postTypeIndex": 0
 }
