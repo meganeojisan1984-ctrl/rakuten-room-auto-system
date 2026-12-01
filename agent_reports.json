@@ -1,29 +1,5 @@
 [
   {
-    "ts": "2026-11-17T00:41:17.562Z",
-    "agent": "poster",
-    "ok": true,
-    "summary": "成功1件/失敗0件"
-  },
-  {
-    "ts": "2026-11-17T00:44:58.190Z",
-    "agent": "promoter",
-    "ok": true,
-    "summary": "IG=成功, Threads=失敗/未設定"
-  },
-  {
-    "ts": "2026-11-17T04:50:52.069Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (美容機器)"
-  },
-  {
-    "ts": "2026-11-17T04:51:06.296Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ1)"
-  },
-  {
     "ts": "2026-11-17T04:55:50.973Z",
     "agent": "poster",
     "ok": false,
@@ -1195,6 +1171,30 @@
   },
   {
     "ts": "2026-12-01T11:22:15.834Z",
+    "agent": "promoter",
+    "ok": false,
+    "summary": "IG=失敗/未設定, Threads=失敗/未設定"
+  },
+  {
+    "ts": "2026-12-01T22:29:50.532Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (美容家電)"
+  },
+  {
+    "ts": "2026-12-01T22:30:11.995Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ1)"
+  },
+  {
+    "ts": "2026-12-01T22:30:11.996Z",
+    "agent": "poster",
+    "ok": true,
+    "summary": "skipped (SKIP_ROOM=1)"
+  },
+  {
+    "ts": "2026-12-01T22:30:22.077Z",
     "agent": "promoter",
     "ok": false,
     "summary": "IG=失敗/未設定, Threads=失敗/未設定"

@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "images": 5,
-  "estimatedUsd": 0.2,
+  "images": 10,
+  "estimatedUsd": 0.4,
   "days": {
     "2026-12-01": 1
   }

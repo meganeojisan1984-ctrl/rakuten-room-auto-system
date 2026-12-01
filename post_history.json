@@ -3456,5 +3456,18 @@
     "captionHead": "これ知らないと年間の掃除コストで損してるかも…！年",
     "slot": "slot2",
     "itemCodeHash": "b169f2cbf7e9"
+  },
+  {
+    "ts": "2026-12-01T22:30:22.078Z",
+    "itemCode": "nissoplus:10000007",
+    "itemName": "【楽天総合1位★ポイントUP】ヘッドスパ 頭皮マッサージ NIPLUX HEAD SPA ヘッドマッサージ ヘッドマッサージャー 機 器 電動 頭皮ブラシ 頭皮ケア 防水 USB充電 コードレス",
+    "genreName": "美容家電",
+    "price": 9800,
+    "postType": 1,
+    "hour": 7,
+    "hook": "question",
+    "captionHead": "まだ頭皮ケア、サロン任せにしてない？時間なくて放置",
+    "slot": "slot0",
+    "itemCodeHash": "8b9a3d7b23bc"
   }
 ]

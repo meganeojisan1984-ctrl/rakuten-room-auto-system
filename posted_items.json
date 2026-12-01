@@ -1,7 +1,5 @@
 {
   "postedItemCodes": [
-    "akol:10000693",
-    "emuemushop:10021345",
     "swarotonya:10002610",
     "yuraraka:10003094",
     "store-marufuku:10000910",
@@ -500,7 +498,8 @@
     "onlystyle:10001108",
     "marble-inc:10000662",
     "bouhan-bousai-goods:10010327",
-    "jyousui:10004280"
+    "jyousui:10004280",
+    "nissoplus:10000007"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -517,5 +516,5 @@
     "nippon-shinyaku-shop:10000228",
     "enterb:10000148"
   ],
-  "postTypeIndex": 0
+  "postTypeIndex": 1
 }
