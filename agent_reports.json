@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-17T04:55:50.973Z",
-    "agent": "poster",
-    "ok": false,
-    "summary": "成功0件/失敗1件 (投稿がROOMに反映されませんでした（商品一覧で未掲載を確認。この商品は再投稿しません）)"
-  },
-  {
-    "ts": "2026-11-17T12:59:23.108Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (アウトドア)"
-  },
-  {
-    "ts": "2026-11-17T12:59:37.499Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ3)"
-  },
-  {
     "ts": "2026-11-17T12:59:37.499Z",
     "agent": "poster",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "promoter",
     "ok": false,
     "summary": "IG=失敗/未設定, Threads=失敗/未設定"
+  },
+  {
+    "ts": "2026-12-02T09:55:21.425Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (PCガジェット)"
+  },
+  {
+    "ts": "2026-12-02T09:55:46.050Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ3)"
+  },
+  {
+    "ts": "2026-12-02T10:00:34.983Z",
+    "agent": "poster",
+    "ok": false,
+    "summary": "成功0件/失敗1件 (投稿がROOMに反映されませんでした（商品一覧で未掲載を確認。この商品は再投稿しません）)"
   }
 ]
