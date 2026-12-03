@@ -499,7 +499,8 @@
     "jyousui:10004280",
     "nissoplus:10000007",
     "ru-collagen:10000136",
-    "ideastore:10000017"
+    "ideastore:10000017",
+    "puchirabbit:10000065"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -517,5 +518,5 @@
     "enterb:10000148",
     "ssk-1:18946217"
   ],
-  "postTypeIndex": 1
+  "postTypeIndex": 2
 }
