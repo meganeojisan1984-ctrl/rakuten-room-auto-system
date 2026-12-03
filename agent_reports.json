@@ -1,29 +1,5 @@
 [
   {
-    "ts": "2026-11-18T19:40:19.936Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ1)"
-  },
-  {
-    "ts": "2026-11-18T19:42:36.236Z",
-    "agent": "poster",
-    "ok": true,
-    "summary": "成功1件/失敗0件"
-  },
-  {
-    "ts": "2026-11-18T19:46:07.971Z",
-    "agent": "promoter",
-    "ok": true,
-    "summary": "IG=成功, Threads=失敗/未設定"
-  },
-  {
-    "ts": "2026-11-18T22:27:21.457Z",
-    "agent": "metrics",
-    "ok": true,
-    "summary": "18件抽出、履歴3件のいいね数を更新"
-  },
-  {
     "ts": "2026-11-18T22:27:21.466Z",
     "agent": "analyst",
     "ok": true,
@@ -1198,5 +1174,29 @@
     "agent": "commander",
     "ok": true,
     "summary": "第133世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-03T21:55:23.477Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (美容機器)"
+  },
+  {
+    "ts": "2026-12-03T21:55:58.162Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ1)"
+  },
+  {
+    "ts": "2026-12-03T21:58:15.542Z",
+    "agent": "poster",
+    "ok": true,
+    "summary": "成功1件/失敗0件"
+  },
+  {
+    "ts": "2026-12-03T21:58:20.770Z",
+    "agent": "promoter",
+    "ok": false,
+    "summary": "IG=失敗/未設定, Threads=失敗/未設定"
   }
 ]

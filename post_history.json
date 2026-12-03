@@ -3514,5 +3514,18 @@
     "itemCodeHash": "b955eca6f096",
     "likes": 8,
     "likesUpdatedAt": "2026-12-03T16:52:23.787Z"
+  },
+  {
+    "ts": "2026-12-03T21:58:20.771Z",
+    "itemCode": "celetown:10000028",
+    "itemName": "【正規品・1年保証】MEラボンエクラ 美顔器 テレビ紹介商品 EMS ラジオ波 RF EP 美肌 フェイスケア スキンケア 美顔器おすすめ 小顔ケア たるみ改善 しわ対策 ほうれい線ケア ハリツヤアップ リフトアップ たるみ引き締め 毛穴ケア 角質ケア 美容家電 美容機器 ホームエステ",
+    "genreName": "美容機器",
+    "price": 29700,
+    "postType": 1,
+    "hour": 6,
+    "hook": "beforeafter",
+    "captionHead": "先月までの私：毛穴開きが気になってスキンケア迷子 ",
+    "slot": "slot0",
+    "itemCodeHash": "9acd74c1a5f8"
   }
 ]
