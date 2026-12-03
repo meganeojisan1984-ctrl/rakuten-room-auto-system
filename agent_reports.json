@@ -1,29 +1,5 @@
 [
   {
-    "ts": "2026-11-17T22:43:58.190Z",
-    "agent": "analyst",
-    "ok": true,
-    "summary": "履歴226件(計測済141) 実売0件(¥0) mode=likes"
-  },
-  {
-    "ts": "2026-11-17T22:44:01.111Z",
-    "agent": "commander",
-    "ok": true,
-    "summary": "第118世代へ更新 (ルールベース)、警告0件"
-  },
-  {
-    "ts": "2026-11-18T03:56:58.991Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (美容機器)"
-  },
-  {
-    "ts": "2026-11-18T03:58:20.172Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ1)"
-  },
-  {
     "ts": "2026-11-18T04:00:38.339Z",
     "agent": "poster",
     "ok": true,
@@ -1195,6 +1171,30 @@
   },
   {
     "ts": "2026-12-02T17:58:50.888Z",
+    "agent": "promoter",
+    "ok": false,
+    "summary": "IG=失敗/未設定, Threads=失敗/未設定"
+  },
+  {
+    "ts": "2026-12-03T03:37:41.068Z",
+    "agent": "scout",
+    "ok": true,
+    "summary": "1件選定 (ダイエット商品)"
+  },
+  {
+    "ts": "2026-12-03T03:38:12.246Z",
+    "agent": "copywriter",
+    "ok": true,
+    "summary": "1件生成 (タイプ1)"
+  },
+  {
+    "ts": "2026-12-03T03:38:12.247Z",
+    "agent": "poster",
+    "ok": true,
+    "summary": "skipped (SKIP_ROOM=1)"
+  },
+  {
+    "ts": "2026-12-03T03:38:17.869Z",
     "agent": "promoter",
     "ok": false,
     "summary": "IG=失敗/未設定, Threads=失敗/未設定"

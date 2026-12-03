@@ -1,7 +1,5 @@
 {
   "postedItemCodes": [
-    "swarotonya:10002610",
-    "yuraraka:10003094",
     "store-marufuku:10000910",
     "rakuten24:11348584",
     "kohnan-eshop:10148615",
@@ -500,7 +498,8 @@
     "bouhan-bousai-goods:10010327",
     "jyousui:10004280",
     "nissoplus:10000007",
-    "ru-collagen:10000136"
+    "ru-collagen:10000136",
+    "ideastore:10000017"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -518,5 +517,5 @@
     "enterb:10000148",
     "ssk-1:18946217"
   ],
-  "postTypeIndex": 0
+  "postTypeIndex": 1
 }

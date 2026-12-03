@@ -3484,5 +3484,18 @@
     "captionHead": "楽天ランキング1位の実績にまず注目してほしい！楽天",
     "slot": "slot0",
     "itemCodeHash": "1a02b6977d85"
+  },
+  {
+    "ts": "2026-12-03T03:38:17.869Z",
+    "itemCode": "ideastore:10000017",
+    "itemName": "【スーパーSALE限定：25％OFF】満腹 腹持ち 置き換えダイエット IDEAスムージーダイエットシリーズ 300g グリーンスムージー ダイエットドリンク ダイエットスムージー ダイエット食品 粉末ドリンク",
+    "genreName": "ダイエット商品",
+    "price": 2187,
+    "postType": 1,
+    "hour": 12,
+    "hook": "empathy",
+    "captionHead": "朝ごはんバタバタで置き換え迷子の人、正直手を挙げて",
+    "slot": "slot1",
+    "itemCodeHash": "0a100f9c1c95"
   }
 ]
