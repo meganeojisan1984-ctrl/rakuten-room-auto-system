@@ -3497,5 +3497,18 @@
     "captionHead": "朝ごはんバタバタで置き換え迷子の人、正直手を挙げて",
     "slot": "slot1",
     "itemCodeHash": "0a100f9c1c95"
+  },
+  {
+    "ts": "2026-12-03T14:00:41.764Z",
+    "itemCode": "puchirabbit:10000065",
+    "itemName": "【4K タッチ操作OK！】モバイルモニター 16インチ 4K UHD 3840x2400 350cd/m 超高輝度 125%sRGB 非光沢IPS パネル Type-C対応 HDMI VESA対応 3年間保証 モニター 持ち運び サブディスプレイ デュアルモニター テレワーク 在宅勤務 EVICIV",
+    "genreName": "PCガジェット",
+    "price": 24999,
+    "postType": 2,
+    "hour": 23,
+    "hook": "empathy",
+    "captionHead": "外出先で作業すると画面小さすぎ問題、正直手を挙げて",
+    "slot": "slot2",
+    "itemCodeHash": "b955eca6f096"
   }
 ]
