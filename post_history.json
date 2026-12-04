@@ -3540,5 +3540,18 @@
     "captionHead": "これ知らないと年間で結構損してるかも…！🎫 クー",
     "slot": "slot1",
     "itemCodeHash": "2b0678f8a9c4"
+  },
+  {
+    "ts": "2026-12-04T11:23:50.860Z",
+    "itemCode": "store-ecovacs-japan:10000405",
+    "itemName": "【クーポン利用で28,800円！11/19〜12/15】ロボット掃除機 DEEBOT N20 PRO PLUS エコバックス ECOVACS 吸引 水拭き メーカー保証最大24ヶ月 ecovacs 掃除機 自動掃除機 掃除ロボット ディーボット ロボット掃除機 2025 高性能 お掃除ロボット エコバッグス 母の日",
+    "genreName": "家電製品",
+    "price": 69800,
+    "postType": 3,
+    "hour": 20,
+    "hook": "story",
+    "captionHead": "深夜2時、またソファ下のホコリと格闘してた…そんな",
+    "slot": "slot2",
+    "itemCodeHash": "749c5facac2b"
   }
 ]
