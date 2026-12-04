@@ -499,7 +499,8 @@
     "ideastore:10000017",
     "puchirabbit:10000065",
     "celetown:10000028",
-    "toyomarket:10000185"
+    "toyomarket:10000185",
+    "store-ecovacs-japan:10000405"
   ],
   "uncertainItemCodes": [
     "mikirona:10000048",
@@ -517,5 +518,5 @@
     "enterb:10000148",
     "ssk-1:18946217"
   ],
-  "postTypeIndex": 1
+  "postTypeIndex": 2
 }
