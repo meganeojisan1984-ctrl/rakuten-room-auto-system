@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-19T22:33:22.856Z",
-    "agent": "analyst",
-    "ok": true,
-    "summary": "履歴232件(計測済145) 実売0件(¥0) mode=likes"
-  },
-  {
-    "ts": "2026-11-19T22:33:25.937Z",
-    "agent": "commander",
-    "ok": true,
-    "summary": "第120世代へ更新 (ルールベース)、警告1件"
-  },
-  {
-    "ts": "2026-11-20T03:47:10.876Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (ダイエット器具)"
-  },
-  {
     "ts": "2026-11-20T03:47:23.705Z",
     "agent": "copywriter",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "commander",
     "ok": true,
     "summary": "第134世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-05T22:01:34.696Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "20件抽出、履歴7件のいいね数を更新"
+  },
+  {
+    "ts": "2026-12-05T22:01:34.704Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴262件(計測済165) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-12-05T22:01:37.815Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第135世代へ更新 (ルールベース)、警告1件"
   }
 ]
