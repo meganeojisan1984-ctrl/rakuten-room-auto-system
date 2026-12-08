@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-20T12:42:22.425Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ3)"
-  },
-  {
-    "ts": "2026-11-20T12:42:22.427Z",
-    "agent": "poster",
-    "ok": true,
-    "summary": "skipped (SKIP_ROOM=1)"
-  },
-  {
-    "ts": "2026-11-20T12:42:22.476Z",
-    "agent": "promoter",
-    "ok": false,
-    "summary": "IG=失敗/未設定, Threads=失敗/未設定"
-  },
-  {
     "ts": "2026-11-20T19:19:26.657Z",
     "agent": "scout",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "commander",
     "ok": true,
     "summary": "第136世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-08T03:48:32.786Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "38件抽出、履歴6件のいいね数を更新"
+  },
+  {
+    "ts": "2026-12-08T03:48:32.798Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴262件(計測済165) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-12-08T03:48:36.051Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第137世代へ更新 (ルールベース)、警告1件"
   }
 ]
