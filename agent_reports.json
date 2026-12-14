@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-21T12:27:07.822Z",
-    "agent": "promoter",
-    "ok": true,
-    "summary": "IG=成功, Threads=失敗/未設定"
-  },
-  {
-    "ts": "2026-11-21T18:20:50.675Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (美容機器)"
-  },
-  {
-    "ts": "2026-11-21T18:21:06.791Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ3)"
-  },
-  {
     "ts": "2026-11-21T18:23:31.136Z",
     "agent": "poster",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "commander",
     "ok": true,
     "summary": "第141世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-14T05:19:58.926Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "38件抽出、履歴6件のいいね数を更新"
+  },
+  {
+    "ts": "2026-12-14T05:19:58.940Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴262件(計測済165) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-12-14T05:20:02.331Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第142世代へ更新 (ルールベース)、警告1件"
   }
 ]
