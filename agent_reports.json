@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-22T12:25:52.914Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (アウトドア)"
-  },
-  {
-    "ts": "2026-11-22T12:26:06.930Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ3)"
-  },
-  {
-    "ts": "2026-11-22T12:26:06.931Z",
-    "agent": "poster",
-    "ok": true,
-    "summary": "skipped (SKIP_ROOM=1)"
-  },
-  {
     "ts": "2026-11-22T12:26:06.983Z",
     "agent": "promoter",
     "ok": false,
@@ -1198,5 +1180,23 @@
     "agent": "commander",
     "ok": true,
     "summary": "第145世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-17T19:20:37.404Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "38件抽出、履歴1件のいいね数を更新"
+  },
+  {
+    "ts": "2026-12-17T19:20:37.412Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴262件(計測済165) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-12-17T19:20:40.693Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第146世代へ更新 (ルールベース)、警告1件"
   }
 ]
