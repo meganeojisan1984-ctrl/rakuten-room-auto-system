@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-24T06:49:54.362Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ1)"
-  },
-  {
-    "ts": "2026-11-24T06:54:44.803Z",
-    "agent": "poster",
-    "ok": false,
-    "summary": "成功0件/失敗1件 (投稿がROOMに反映されませんでした（商品一覧で未掲載を確認。この商品は再投稿しません）)"
-  },
-  {
-    "ts": "2026-11-24T14:42:11.675Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (アウトドア)"
-  },
-  {
     "ts": "2026-11-24T14:42:26.614Z",
     "agent": "copywriter",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "commander",
     "ok": true,
     "summary": "第154世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-26T19:07:04.165Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "20件抽出、履歴5件のいいね数を更新"
+  },
+  {
+    "ts": "2026-12-26T19:07:04.292Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴262件(計測済165) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-12-26T19:07:06.596Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第155世代へ更新 (ルールベース)、警告1件"
   }
 ]
