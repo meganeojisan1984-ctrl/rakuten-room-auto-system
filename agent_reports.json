@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-25T05:14:24.135Z",
-    "agent": "promoter",
-    "ok": true,
-    "summary": "IG=成功, Threads=失敗/未設定"
-  },
-  {
-    "ts": "2026-11-25T14:05:29.956Z",
-    "agent": "scout",
-    "ok": true,
-    "summary": "1件選定 (家電製品)"
-  },
-  {
-    "ts": "2026-11-25T14:05:46.477Z",
-    "agent": "copywriter",
-    "ok": true,
-    "summary": "1件生成 (タイプ2)"
-  },
-  {
     "ts": "2026-11-25T14:05:46.479Z",
     "agent": "poster",
     "ok": true,
@@ -1198,5 +1180,23 @@
     "agent": "commander",
     "ok": true,
     "summary": "第159世代へ更新 (ルールベース)、警告1件"
+  },
+  {
+    "ts": "2026-12-31T21:04:12.592Z",
+    "agent": "metrics",
+    "ok": true,
+    "summary": "20件抽出、履歴8件のいいね数を更新"
+  },
+  {
+    "ts": "2026-12-31T21:04:12.603Z",
+    "agent": "analyst",
+    "ok": true,
+    "summary": "履歴262件(計測済165) 実売0件(¥0) mode=likes"
+  },
+  {
+    "ts": "2026-12-31T21:04:14.976Z",
+    "agent": "commander",
+    "ok": true,
+    "summary": "第160世代へ更新 (ルールベース)、警告1件"
   }
 ]
